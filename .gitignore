@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+
+# Local model/data caches can be very large and should be regenerated.
+.cache/
+cache/
+models/
+checkpoints/
+
+# Keep experiment outputs in results/, but avoid accidental huge binary dumps.
+*.safetensors
+*.bin
+*.pt
+*.pth

@@ -1,0 +1,2 @@
+index,source,reference,prediction,latency_ms,source_chars,prediction_chars
+0,뭐 하는 거야?,What are you doing?,What are you doing?,460.03566600120394,8,19

@@ -1,0 +1,6 @@
+index,source,reference,prediction,latency_ms,source_chars,prediction_chars
+0,"데이브, 가르시아가 볼 수 있게 마케일라의 컴퓨터를 켜주세요","Dave, can you turn on Markayla's computer so Garcia can scan it.","Dave, turn Markayla's computer on so Garcia can see it.",1057.3445829941193,33,55
+1,무슨 문제가 있나요?,We could all stand a little good news.,Is there a problem?,230.52341600123327,11,19
+2,- 점장님은 아시잖아요,You know me Since a long time.,- You know that.,454.77833400218515,12,16
+3,- 잊을뻔 했다 - 어디 가니?,Why is he touching the oven?,- Where are you going?,554.9878749952768,17,22
+4,그 사람이 이런 일을 하려고 생각했다는 걸 알았다면,I also want to check the place where she saw the fireball. I just completed my research paper anyway. Yes.,"If I had known he was thinking about doing this,",237.22904199530603,28,48

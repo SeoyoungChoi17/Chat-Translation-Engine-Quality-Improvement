@@ -1,0 +1,4 @@
+index,source,reference,prediction,latency_ms,source_chars,prediction_chars
+0,What are you doing?,뭐 하는 거야?,VipTube 신뢰할 수 있는 general,748.5527090029791,19,24
+1,"Wait, I'll join now.","잠깐만, 나 지금 들어갈게.",", US 호텔61일 KC.",860.2135000037379,20,14
+2,Oh really? Then let's try again.,아 진짜? 그럼 우리 다시 해보자.,Whiskey for 중심 호텔  ND.,758.3035829957225,32,22

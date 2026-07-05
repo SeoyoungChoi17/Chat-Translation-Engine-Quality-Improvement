@@ -1,0 +1,6 @@
+index,source,reference,prediction,latency_ms,source_chars,prediction_chars
+0,What are you doing?,뭐 하는 거야?,뭐 하는 거야?,5596.231458999682,19,8
+1,"Wait, I'll join now.","잠깐만, 나 지금 들어갈게.","잠깐, 이제 가요.",2664.2113749985583,20,10
+2,Oh really? Then let's try again.,아 진짜? 그럼 우리 다시 해보자.,그럼 다시 한번 해볼까요?,2377.0139170010225,32,14
+3,Heal me! I'm almost dead.,힐 좀 줘! 나 거의 죽었어.,"치료해, 거의 죽었어",2352.0512499962933,25,11
+4,"It's okay, we can win the next round.","괜찮아, 다음 판에 이기면 돼.","괜찮아, 우리는 다음 라운드를 이길 수 있습니다.",3821.4555000013206,37,27

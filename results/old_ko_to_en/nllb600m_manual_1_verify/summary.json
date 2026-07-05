@@ -1,0 +1,14 @@
+{
+  "model": "facebook/nllb-200-distilled-600M",
+  "model_family": "nllb",
+  "dataset": "manual",
+  "split": "test",
+  "num_examples": 1,
+  "device": "mps",
+  "bleu": 100.00000000000004,
+  "chrf": 100.0,
+  "avg_latency_ms": 1652.354291996744,
+  "median_latency_ms": 1652.354291996744,
+  "p95_latency_ms": 1652.354291996744,
+  "sacrebleu_signature": null
+}

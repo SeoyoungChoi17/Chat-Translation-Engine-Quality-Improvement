@@ -1,0 +1,5 @@
+{"index":0,"source":"데이브, 가르시아가 볼 수 있게 마케일라의 컴퓨터를 켜주세요","reference":"Dave, can you turn on Markayla's computer so Garcia can scan it.","prediction":"Dave, turn Markayla's computer on so Garcia can see it.","latency_ms":1057.3445829941,"source_chars":33,"prediction_chars":55}
+{"index":1,"source":"무슨 문제가 있나요?","reference":"We could all stand a little good news.","prediction":"Is there a problem?","latency_ms":230.5234160012,"source_chars":11,"prediction_chars":19}
+{"index":2,"source":"- 점장님은 아시잖아요","reference":"You know me Since a long time.","prediction":"- You know that.","latency_ms":454.7783340022,"source_chars":12,"prediction_chars":16}
+{"index":3,"source":"- 잊을뻔 했다 - 어디 가니?","reference":"Why is he touching the oven?","prediction":"- Where are you going?","latency_ms":554.9878749953,"source_chars":17,"prediction_chars":22}
+{"index":4,"source":"그 사람이 이런 일을 하려고 생각했다는 걸 알았다면","reference":"I also want to check the place where she saw the fireball. I just completed my research paper anyway. Yes.","prediction":"If I had known he was thinking about doing this,","latency_ms":237.2290419953,"source_chars":28,"prediction_chars":48}

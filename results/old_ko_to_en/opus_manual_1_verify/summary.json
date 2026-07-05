@@ -1,0 +1,14 @@
+{
+  "model": "Helsinki-NLP/opus-mt-ko-en",
+  "model_family": "generic",
+  "dataset": "manual",
+  "split": "test",
+  "num_examples": 1,
+  "device": "mps",
+  "bleu": 100.00000000000004,
+  "chrf": 100.0,
+  "avg_latency_ms": 460.03566600120394,
+  "median_latency_ms": 460.03566600120394,
+  "p95_latency_ms": 460.03566600120394,
+  "sacrebleu_signature": null
+}

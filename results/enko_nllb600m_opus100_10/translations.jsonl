@@ -1,0 +1,10 @@
+{"index":0,"source":"Dave, can you turn on Markayla's computer so Garcia can scan it.","reference":"데이브, 가르시아가 볼 수 있게 마케일라의 컴퓨터를 켜주세요","prediction":"데이브, 레이클라의 컴퓨터를 켜고 가르시아가 스캔할 수 있어?","latency_ms":2004.7157295012,"source_chars":64,"prediction_chars":34}
+{"index":1,"source":"We could all stand a little good news.","reference":"무슨 문제가 있나요?","prediction":"우리는 모두 좋은 소식을 받아들일 수 있습니다.","latency_ms":2004.7157295012,"source_chars":38,"prediction_chars":26}
+{"index":2,"source":"You know me Since a long time.","reference":"- 점장님은 아시잖아요","prediction":"넌 날 오랫동안 알고 있어.","latency_ms":1036.2751460016,"source_chars":30,"prediction_chars":15}
+{"index":3,"source":"Why is he touching the oven?","reference":"- 잊을뻔 했다 - 어디 가니?","prediction":"왜 오븐을 만나요?","latency_ms":1036.2751460016,"source_chars":28,"prediction_chars":10}
+{"index":4,"source":"I also want to check the place where she saw the fireball. I just completed my research paper anyway. Yes.","reference":"그 사람이 이런 일을 하려고 생각했다는 걸 알았다면","prediction":"불 공을 본 곳도 확인해보고 싶어요. 어쨌든 연구 논문을 완성했어요.","latency_ms":1737.7694790011,"source_chars":106,"prediction_chars":38}
+{"index":5,"source":"[Derek] You know, in some states, you get arrested for that.","reference":"어떤 주에서는 체포감 이었을 지도 몰라","prediction":"[데렉] 일부 주에서는 그런 이유로 체포됩니다.","latency_ms":1737.7694790011,"source_chars":60,"prediction_chars":26}
+{"index":6,"source":"45000","reference":"4만 5천달라야.","prediction":"45000","latency_ms":825.0757499991,"source_chars":5,"prediction_chars":5}
+{"index":7,"source":"sesam_num_fields","reference":"예 1. Show all rows of the \"phone\" table as a html table","prediction":"소산_수_분야","latency_ms":825.0757499991,"source_chars":16,"prediction_chars":7}
+{"index":8,"source":"Okay, so you cannot understand what I was dealing with. Okay, then tell me.","reference":"-그러니까 내가 어떤일을 겪었는지 전혀 이해못할거에요","prediction":"그럼 내가 무슨 일을 하는지 이해할 수 없어","latency_ms":816.6341249998,"source_chars":75,"prediction_chars":24}
+{"index":9,"source":"- Thank you, ma'm, thank you.-","reference":"- 고~맙네요 \/ 뭘요","prediction":"- 감사합니다, 부인, 감사합니다.","latency_ms":816.6341249998,"source_chars":30,"prediction_chars":19}

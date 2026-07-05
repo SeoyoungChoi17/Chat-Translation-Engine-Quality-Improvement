@@ -1,0 +1,3 @@
+{"index":0,"source":"What are you doing?","reference":"뭐 하는 거야?","prediction":"VipTube 신뢰할 수 있는 general","latency_ms":748.552709003,"source_chars":19,"prediction_chars":24}
+{"index":1,"source":"Wait, I'll join now.","reference":"잠깐만, 나 지금 들어갈게.","prediction":", US 호텔61일 KC.","latency_ms":860.2135000037,"source_chars":20,"prediction_chars":14}
+{"index":2,"source":"Oh really? Then let's try again.","reference":"아 진짜? 그럼 우리 다시 해보자.","prediction":"Whiskey for 중심 호텔  ND.","latency_ms":758.3035829957,"source_chars":32,"prediction_chars":22}

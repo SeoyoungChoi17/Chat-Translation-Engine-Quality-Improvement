@@ -1,0 +1,11 @@
+index,source,reference,prediction,latency_ms,source_chars,prediction_chars
+0,"Dave, can you turn on Markayla's computer so Garcia can scan it.","데이브, 가르시아가 볼 수 있게 마케일라의 컴퓨터를 켜주세요","데이브, 레이클라의 컴퓨터를 켜고 가르시아가 스캔할 수 있어?",2004.7157295011857,64,34
+1,We could all stand a little good news.,무슨 문제가 있나요?,우리는 모두 좋은 소식을 받아들일 수 있습니다.,2004.7157295011857,38,26
+2,You know me Since a long time.,- 점장님은 아시잖아요,넌 날 오랫동안 알고 있어.,1036.2751460015716,30,15
+3,Why is he touching the oven?,- 잊을뻔 했다 - 어디 가니?,왜 오븐을 만나요?,1036.2751460015716,28,10
+4,I also want to check the place where she saw the fireball. I just completed my research paper anyway. Yes.,그 사람이 이런 일을 하려고 생각했다는 걸 알았다면,불 공을 본 곳도 확인해보고 싶어요. 어쨌든 연구 논문을 완성했어요.,1737.7694790011446,106,38
+5,"[Derek] You know, in some states, you get arrested for that.",어떤 주에서는 체포감 이었을 지도 몰라,[데렉] 일부 주에서는 그런 이유로 체포됩니다.,1737.7694790011446,60,26
+6,45000,4만 5천달라야.,45000,825.0757499990868,5,5
+7,sesam_num_fields,"예 1. Show all rows of the ""phone"" table as a html table",소산_수_분야,825.0757499990868,16,7
+8,"Okay, so you cannot understand what I was dealing with. Okay, then tell me.",-그러니까 내가 어떤일을 겪었는지 전혀 이해못할거에요,그럼 내가 무슨 일을 하는지 이해할 수 없어,816.6341249998368,75,24
+9,"- Thank you, ma'm, thank you.-",- 고~맙네요 / 뭘요,"- 감사합니다, 부인, 감사합니다.",816.6341249998368,30,19

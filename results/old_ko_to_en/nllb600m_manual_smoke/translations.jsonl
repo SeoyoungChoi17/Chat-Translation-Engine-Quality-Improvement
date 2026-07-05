@@ -1,0 +1,3 @@
+{"index":0,"source":"뭐 하는 거야?","reference":"What are you doing?","prediction":"What are you doing?","latency_ms":5012.9195419941,"source_chars":8,"prediction_chars":19}
+{"index":1,"source":"잠깐만, 나 지금 들어갈게.","reference":"Wait, I'll join now.","prediction":"Wait, I'm going in now.","latency_ms":1794.0817080016,"source_chars":15,"prediction_chars":23}
+{"index":2,"source":"아 진짜? 그럼 우리 다시 해보자.","reference":"Oh really? Then let's try again.","prediction":"Let's try it again.","latency_ms":1195.3177500036,"source_chars":19,"prediction_chars":19}

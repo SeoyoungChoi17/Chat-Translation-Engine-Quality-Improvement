@@ -1,0 +1,4 @@
+index,source,reference,prediction,latency_ms,source_chars,prediction_chars
+0,What are you doing?,뭐 하는 거야?,뭐하는 거야?,1770.3426250009215,19,7
+1,"Wait, I'll join now.","잠깐만, 나 지금 들어갈게.","잠깐, 이제 합류할게요.",996.5905830031261,20,13
+2,Oh really? Then let's try again.,아 진짜? 그럼 우리 다시 해보자.,그럼 다시 시도해 보죠,1078.5464579967083,32,12

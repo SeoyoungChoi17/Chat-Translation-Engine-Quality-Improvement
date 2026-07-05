@@ -1,0 +1,5 @@
+{"index":0,"source":"What are you doing?","reference":"뭐 하는 거야?","prediction":"뭐 하는 거야?","latency_ms":5596.2314589997,"source_chars":19,"prediction_chars":8}
+{"index":1,"source":"Wait, I'll join now.","reference":"잠깐만, 나 지금 들어갈게.","prediction":"잠깐, 이제 가요.","latency_ms":2664.2113749986,"source_chars":20,"prediction_chars":10}
+{"index":2,"source":"Oh really? Then let's try again.","reference":"아 진짜? 그럼 우리 다시 해보자.","prediction":"그럼 다시 한번 해볼까요?","latency_ms":2377.013917001,"source_chars":32,"prediction_chars":14}
+{"index":3,"source":"Heal me! I'm almost dead.","reference":"힐 좀 줘! 나 거의 죽었어.","prediction":"치료해, 거의 죽었어","latency_ms":2352.0512499963,"source_chars":25,"prediction_chars":11}
+{"index":4,"source":"It's okay, we can win the next round.","reference":"괜찮아, 다음 판에 이기면 돼.","prediction":"괜찮아, 우리는 다음 라운드를 이길 수 있습니다.","latency_ms":3821.4555000013,"source_chars":37,"prediction_chars":27}

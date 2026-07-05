@@ -1,0 +1,14 @@
+{
+  "model": "facebook/nllb-200-1.3B",
+  "model_family": "nllb",
+  "dataset": "manual",
+  "split": "test",
+  "num_examples": 5,
+  "device": "mps",
+  "bleu": 15.01961418099183,
+  "chrf": 21.575136949672192,
+  "avg_latency_ms": 3362.1927001993754,
+  "median_latency_ms": 2664.2113749985583,
+  "p95_latency_ms": 5241.27626720001,
+  "sacrebleu_signature": null
+}
